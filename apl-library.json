@@ -1,20 +1,20 @@
 {
-  "name": "mermaid_builder",
-  "package": "mermaid_builder",
-  "version": "1.0.0",
-  "title": "مكتبة mermaid_builder — مكتبة mermaid_builder للغة APL للغة APL",
-  "description": "مكتبة mermaid_builder للغة APL. كلمات عربية للغة APL تلف حزمة mermaid_builder.",
-  "entry": "mermaid_builder_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mermaid_builder"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mermaid_builder"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mermaid_builder"
+ "name": "mermaid_builder",
+ "package": "mermaid_builder",
+ "version": "1.0.0",
+ "title": "مكتبة mermaid_builder للغة APL",
+ "description": "مكتبة mermaid_builder للغة APL. كلمات عربية للغة APL تلف حزمة mermaid_builder.",
+ "entry": "mermaid_builder_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mermaid_builder"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mermaid_builder"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mermaid_builder"
 }
