@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة mermaid_builder للغة APL
 
 مكتبة mermaid_builder للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mermaid_builder`.
